@@ -1,0 +1,79 @@
+format = """
+$directory$git_branch$git_status$fill$nix_shell$python$jobs
+$character"""
+right_format = "$cmd_duration"
+add_newline = true
+continuation_prompt = "[∙](#6A8A86) "
+
+[fill]
+symbol = ""
+
+[directory]
+format = "[󰉋 $path](#82A8C4) "
+truncation_length = 3
+truncate_to_repo = true
+
+[git_branch]
+style = "#BEA86C"
+format = " [󰊢 ]($style)[$branch](#BEA860) "
+
+[git_status]
+format = "([$all_status$ahead_behind]($style))"
+style = "#6A8A86"
+staged = "[+](#7CA090)"
+modified = "[~](#BEA86C)"
+untracked = "[?](#82A8C4)"
+deleted = "[-](#B07A72)"
+renamed = "[»](#88BCB4)"
+stashed = "[󰆓 ](#CCA0AD)"
+conflicted = "[!](#CC8F88)"
+ahead = "[↑](#7CA090)"
+behind = "[↓](#CC8F88)"
+diverged = "[↕](#D6C484)"
+
+[git_metrics]
+disabled = false
+format = "([+$added](#7CA090) [-$deleted](#B07A72) )"
+
+[nix_shell]
+format = "[$name]($style) "
+style = "#88BCB4"
+impure_msg = ""
+pure_msg = ""
+
+[python]
+style = "#BEA86C"
+format = "[$virtualenv]($style) "
+detect_folders = [".venv", "venv"]
+
+[jobs]
+format = "[󰜎 $number]($style) "
+style = "#BEA86C"
+threshold = 1
+
+[cmd_duration]
+format = "[󱎫 $duration](#82A8C4) "
+min_time = 1000
+
+[character]
+success_symbol = "[󱞩](#88BCB4)"
+error_symbol = "[󱞩](#B07A72)"
+vimcmd_symbol = "[󱞩](#7CA090)"
+
+[package]
+disabled = true
+
+[nodejs]
+disabled = true
+
+[rust]
+disabled = true
+
+[golang]
+disabled = true
+
+[hostname]
+disabled = true
+
+[username]
+disabled = true

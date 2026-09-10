@@ -1,0 +1,13 @@
+{
+  "cpu": {
+    "interval": 2,
+    "format": "{icon} {usage}%",
+    "format-icons": ["󰡳", "󰡵", "󰊚"],
+    "states": {
+      "low": 0,
+      "medium": 30,
+      "high": 70
+    },
+    "on-click": "ghostty -e btop"
+  }
+}

@@ -1,0 +1,26 @@
+# Copy to ~/.zshenv (or ~/dotfiles/.zshenv, gitignored) and fill locally.
+# Real keys stay on your machine only — never commit them.
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+
+# Load optional local overrides (not in git)
+[ -f "$HOME/.zshenv.local" ] && . "$HOME/.zshenv.local"
+[ -f "$HOME/.env" ] && set -a && . "$HOME/.env" && set +a
+
+# Templates — replace via env, keep placeholders short:
+export OPENAI_API_KEY=${OPENAI_API_KEY:-}
+export GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
+export GOOGLE_CSE_ID=${GOOGLE_CSE_ID:-}
+export COHERE_API_KEY=${COHERE_API_KEY:-}
+export SERPER_API_KEY=${SERPER_API_KEY:-}
+export SERP_API_KEY=${SERP_API_KEY:-}
+export BROWSERLESS_API_KEY=${BROWSERLESS_API_KEY:-}
+export ALPHAVANTAGE_API_KEY=${ALPHAVANTAGE_API_KEY:-}
+export SEC_API_API_KEY=${SEC_API_API_KEY:-}
+export POLYGON_API_KEY=${POLYGON_API_KEY:-}
+
+export DB_HOST=${DB_HOST:-localhost}
+export DB_NAME=${DB_NAME:-postgres}
+export DB_PORT=${DB_PORT:-5432}
+export DB_USER=${DB_USER:-postgres}
+# Set DB connection locally, e.g. in ~/.zshenv.local
+# export DB_CONNECTION_STRING=${DB_CONNECTION_STRING:-}

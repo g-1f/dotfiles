@@ -1,0 +1,25 @@
+{
+  "clock": {
+    "format": "󰥔 {:%H:%M}",
+    "format-alt": "󰃭 {:%A, %B %d, %Y}",
+    "tooltip-format": "<big>󰃭 {:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "calendar": {
+      "mode": "year",
+      "mode-mon-col": 3,
+      "weeks-pos": "right",
+      "on-scroll": 1,
+      "format": {
+        "months": "<span color='#88BCB4'><b>{}</b></span>",
+        "days": "<span color='#D8D8D4'><b>{}</b></span>",
+        "weeks": "<span color='#6A8A86'><b>W{}</b></span>",
+        "weekdays": "<span color='#BEA86C'><b>{}</b></span>",
+        "today": "<span color='#88BCB4'><b><u>{}</u></b></span>"
+      }
+    },
+    "actions": {
+      "on-click-right": "mode",
+      "on-scroll-up": "shift_up",
+      "on-scroll-down": "shift_down"
+    }
+  }
+}

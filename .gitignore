@@ -1,0 +1,31 @@
+# OS / editor
+.DS_Store
+*.backup
+*.bak
+
+# Secrets — never commit real values (see .zshenv.example)
+.zshenv
+.zshenv.local
+.env
+.env.*
+!.env.example
+
+# Machine-specific (regenerate locally)
+nixos/hardware-configuration.nix
+
+# Personal / licensed — keep local only
+brave/
+fonts/*.otf
+fonts/*.ttf
+
+# Histories, caches, keys
+*history
+.cache/
+.local/share/
+.ssh/
+*.pem
+*.key
+id_ed25519*
+known_hosts
+.claude.json
+node_modules/

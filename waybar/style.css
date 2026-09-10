@@ -1,0 +1,178 @@
+/* Forest at Dusk - Pill Style */
+
+* {
+  min-height: 0;
+  font-family: "TX-02", monospace;
+  font-size: 14px;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+}
+
+#waybar {
+  background-color: transparent;
+}
+
+#waybar .module {
+  padding: 0px 10px;
+}
+
+/* Pill containers */
+#group-1,
+#group-2,
+#group-3,
+#group-4,
+#group-5 {
+  background: #212325;
+  border-radius: 8px;
+  border: 2px solid #3C4042;
+  margin: 0px 4px;
+  padding: 0 4px;
+}
+
+tooltip {
+  background: #28292B;
+  border: 2px solid #3C4042;
+  border-radius: 8px;
+}
+
+tooltip label {
+  color: #D8D8D4;
+  padding: 8px;
+}
+
+/* Workspaces */
+#workspaces {
+  padding: 0 4px;
+}
+
+#workspaces button {
+  color: #6A8A86;
+  padding: 4px 8px;
+  margin: 2px;
+  border-radius: 6px;
+  background: transparent;
+  transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.682);
+}
+
+#workspaces button.active {
+  color: #212325;
+  background: #88BCB4;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+#workspaces button:hover {
+  color: #96D4C8;
+  background: #2C3032;
+}
+
+#workspaces button.urgent {
+  color: #212325;
+  background: #B07A72;
+}
+
+/* Window */
+#window {
+  color: #6A8A86;
+  padding: 0 12px;
+  font-style: italic;
+}
+
+/* CPU */
+#cpu {
+  color: #82A8C4;
+}
+
+#cpu.medium {
+  color: #BEA86C;
+}
+
+#cpu.high {
+  color: #B07A72;
+}
+
+/* Memory */
+#memory {
+  color: #CCA0AD;
+}
+
+#memory.medium {
+  color: #BEA86C;
+}
+
+#memory.high {
+  color: #B07A72;
+}
+
+/* Disk */
+#disk {
+  color: #7CA090;
+}
+
+#disk.medium {
+  color: #BEA86C;
+}
+
+#disk.high {
+  color: #B07A72;
+}
+
+/* Wireplumber */
+#wireplumber {
+  color: #7CA090;
+}
+
+#wireplumber.muted {
+  color: #B07A72;
+}
+
+/* Bluetooth */
+#bluetooth {
+  color: #82A8C4;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+  color: #6A8A86;
+}
+
+#bluetooth.connected {
+  color: #96D4C8;
+}
+
+/* Network */
+#network {
+  color: #BEA86C;
+}
+
+#network.disconnected {
+  color: #B07A72;
+}
+
+/* Clock */
+#clock {
+  color: #88BCB4;
+  font-weight: bold;
+}
+
+/* Tray */
+#tray {
+  padding: 0 4px;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+  -gtk-icon-effect: highlight;
+}
+
+/* Animation for critical states */
+@keyframes blink {
+  to {
+    color: #D8D8D4;
+  }
+}

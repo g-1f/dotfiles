@@ -1,0 +1,16 @@
+{
+  "network": {
+    "interval": 3,
+    "format-wifi": "{icon} {signalStrength}%",
+    "format-ethernet": "󰈀",
+    "format-linked": "󰈁 {ifname}",
+    "format-disconnected": "󰖪",
+    "format-alt": "{icon} {bandwidthDownBytes}  {bandwidthUpBytes}",
+    "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+    "tooltip-format-wifi": "󰤨 {essid}\n󰩟 {ipaddr}/{cidr}\n󰕒 {bandwidthDownBytes}  󰕑 {bandwidthUpBytes}\n󰣺 {signalStrength}% | {frequency}MHz",
+    "tooltip-format-ethernet": "󰈀 {ifname}\n󰩟 {ipaddr}/{cidr}\n󰕒 {bandwidthDownBytes}  󰕑 {bandwidthUpBytes}",
+    "tooltip-format-disconnected": "󰖪 Disconnected",
+    "on-click": "nm-connection-editor",
+    "on-click-right": "ghostty -e nmtui"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 35,
+  "margin-left": 8,
+  "margin-right": 8,
+  "margin-top": 8,
+  "margin-bottom": 0,
+  "spacing": 10,
+  "reload_style_on_change": true,
+
+  "include": [
+    "~/.config/waybar/Modules/hyprland-workspaces.jsonc",
+    "~/.config/waybar/Modules/hyprland-window.jsonc",
+    "~/.config/waybar/Modules/clock.jsonc",
+    "~/.config/waybar/Modules/cpu.jsonc",
+    "~/.config/waybar/Modules/memory.jsonc",
+    "~/.config/waybar/Modules/disk.jsonc",
+    "~/.config/waybar/Modules/network.jsonc",
+    "~/.config/waybar/Modules/wireplumber.jsonc",
+    "~/.config/waybar/Modules/bluetooth.jsonc",
+    "~/.config/waybar/Modules/tray.jsonc"
+  ],
+
+  "modules-left": [
+    "group/group-1"
+  ],
+  "modules-center": [
+    "group/group-2"
+  ],
+  "modules-right": [
+    "group/group-3",
+    "group/group-4",
+    "group/group-5"
+  ],
+
+  "group/group-1": {
+    "orientation": "horizontal",
+    "modules": [
+      "hyprland/workspaces"
+    ]
+  },
+
+  "group/group-2": {
+    "orientation": "horizontal",
+    "modules": [
+      "hyprland/window"
+    ]
+  },
+
+  "group/group-3": {
+    "orientation": "horizontal",
+    "modules": [
+      "cpu",
+      "memory",
+      "disk"
+    ]
+  },
+
+  "group/group-4": {
+    "orientation": "horizontal",
+    "modules": [
+      "wireplumber",
+      "bluetooth",
+      "network"
+    ]
+  },
+
+  "group/group-5": {
+    "orientation": "horizontal",
+    "modules": [
+      "clock",
+      "tray"
+    ]
+  }
+}
