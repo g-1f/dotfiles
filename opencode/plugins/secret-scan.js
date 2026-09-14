@@ -1,8 +1,7 @@
 // Secret-scan hook for opencode.
 //
 // Blocks `write` / `edit` tool calls whose NEW content matches high-confidence
-// secret patterns (API keys, tokens, private keys). Patterns adapted from ECC's
-// security-audit tool (~/ECC/.opencode/tools/security-audit.ts).
+// secret patterns (API keys, tokens, private keys).
 //
 // Auto-loaded from ~/.config/opencode/plugins/ — no build step, no deps.
 // Source of truth: ~/dotfiles/opencode/plugins/secret-scan.js
