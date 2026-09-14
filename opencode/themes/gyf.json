@@ -66,11 +66,11 @@
     "syntaxComment": { "dark": "gyf-comment", "light": "gyf-comment" },
     "syntaxKeyword": { "dark": "gyf-magenta", "light": "gyf-magenta" },
     "syntaxFunction": { "dark": "gyf-blue", "light": "gyf-blue" },
-    "syntaxVariable": { "dark": "gyf-fg", "light": "gyf-fg" },
+    "syntaxVariable": { "dark": "gyf-bright-blue", "light": "gyf-bright-blue" },
     "syntaxString": { "dark": "gyf-green", "light": "gyf-green" },
-    "syntaxNumber": { "dark": "gyf-bright-yellow", "light": "gyf-bright-yellow" },
+    "syntaxNumber": { "dark": "gyf-red", "light": "gyf-red" },
     "syntaxType": { "dark": "gyf-yellow", "light": "gyf-yellow" },
     "syntaxOperator": { "dark": "gyf-cyan", "light": "gyf-cyan" },
-    "syntaxPunctuation": { "dark": "gyf-fg", "light": "gyf-fg" }
+    "syntaxPunctuation": { "dark": "gyf-comment", "light": "gyf-comment" }
   }
 }
