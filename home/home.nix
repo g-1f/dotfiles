@@ -37,6 +37,15 @@
     "opencode/plugins/secret-scan.js" = {
       source = ../opencode/plugins/secret-scan.js;
     };
+    # Shared skill library, read by both opencode and Claude Code.
+    "opencode/skills" = {
+      source = ../opencode/skills;
+      recursive = true;
+    };
+    "opencode/commands" = {
+      source = ../opencode/commands;
+      recursive = true;
+    };
     "starship.toml" = {
       source = ../starship/starship.toml;
     };
@@ -50,6 +59,12 @@
     recursive = true;
   };
   home.file."Pictures/.keep".text = "";
+  # Same skills for Claude Code. recursive = true links each file, so
+  # Claude-only skills can be added alongside in ~/.claude/skills.
+  home.file.".claude/skills" = {
+    source = ../opencode/skills;
+    recursive = true;
+  };
   # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
   # USER PACKAGES
   # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -141,6 +156,7 @@
       mod-tui = "nvim ~/dotfiles/opencode/tui.json";
       mod-theme = "nvim ~/dotfiles/opencode/themes/gyf.json";
       mod-hooks = "nvim ~/dotfiles/opencode/plugins/secret-scan.js";
+      mod-skills = "cd ~/dotfiles/opencode/skills && nvim";
       mod-zsh = "nvim ~/dotfiles/home/home.nix";
       mod-home = "nvim ~/dotfiles/home/home.nix";
       mod-nix = "nvim ~/dotfiles/nixos/configuration.nix";

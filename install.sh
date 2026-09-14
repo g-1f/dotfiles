@@ -21,5 +21,14 @@ link "$DOTFILES/ghostty" "$HOME/.config/ghostty"
 link "$DOTFILES/starship/starship.toml" "$HOME/.config/starship.toml"
 link "$DOTFILES/opencode/opencode.jsonc" "$HOME/.config/opencode/opencode.jsonc"
 link "$DOTFILES/opencode/tui.json" "$HOME/.config/opencode/tui.json"
+link "$DOTFILES/opencode/themes/gyf.json" "$HOME/.config/opencode/themes/gyf.json"
+link "$DOTFILES/opencode/plugins/secret-scan.js" "$HOME/.config/opencode/plugins/secret-scan.js"
+link "$DOTFILES/opencode/skills" "$HOME/.config/opencode/skills"
+link "$DOTFILES/opencode/commands" "$HOME/.config/opencode/commands"
 link "$DOTFILES/zsh/.zshrc" "$HOME/.zshrc"
+
+# Share the opencode skill library with Claude Code (per-skill symlinks,
+# so Claude-only skills can live alongside them in ~/.claude/skills).
+"$DOTFILES/claude/sync-opencode-skills.sh"
+
 echo "done. Fill ~/.zshenv locally; secrets never go in git."
