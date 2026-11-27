@@ -35,3 +35,7 @@ export EDITOR="nvim"
 HISTSIZE=10000
 SAVEHIST=10000
 HISTFILE=~/.zsh_history
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/gyf/.local/bin:$PATH"
