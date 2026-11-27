@@ -9,15 +9,15 @@ vim.opt.rtp:prepend(lazypath)
 local my_theme = {
   bg             = "#232425",
   fg             = "#CCCCC8",
-  black          = "#1E2022",
-  red            = "#B07A72",
+  black          = "#3B3E40",
+  red            = "#BC847C",
   green          = "#7CA090",
   yellow         = "#BEA86C",
   blue           = "#82A8C4",
   magenta        = "#CCA0AD",
   cyan           = "#88BCB4",
   white          = "#D8D8D4",
-  bright_black   = "#2C3032",
+  bright_black   = "#8E8E88",
   bright_red     = "#CC8F88",
   bright_green   = "#90C8A4",
   bright_yellow  = "#D6C484",
@@ -25,7 +25,13 @@ local my_theme = {
   bright_magenta = "#E4B8C4",
   bright_cyan    = "#96D4C8",
   bright_white   = "#E8EAE6",
-  comment        = "#6E7F7C",
+  surface0       = "#2C2E30",
+  surface1       = "#35373A",
+  selection      = "#3E4247",
+  border         = "#484B4F",
+  overlay1       = "#727578",
+  comment        = "#8E8E88",
+  peach          = "#CCA58E",
 }
 
 -- 3. Core Color Engine
@@ -39,91 +45,99 @@ local function apply_my_theme()
 
   -- Base UI
   hl(0, "Normal", { fg = my_theme.fg, bg = my_theme.bg })
-  hl(0, "NormalFloat", { fg = my_theme.fg, bg = my_theme.bg })
-  hl(0, "FloatBorder", { fg = my_theme.bright_black, bg = my_theme.bg })
-  hl(0, "LineNr", { fg = my_theme.bright_black })
-  hl(0, "CursorLine", { bg = my_theme.bright_black })
+  hl(0, "NormalFloat", { fg = my_theme.fg, bg = my_theme.surface0 })
+  hl(0, "FloatBorder", { fg = my_theme.border, bg = my_theme.surface0 })
+  hl(0, "LineNr", { fg = my_theme.comment })
+  hl(0, "CursorLine", { bg = my_theme.surface0 })
   hl(0, "CursorLineNr", { fg = my_theme.cyan, bold = true })
-  hl(0, "Visual", { bg = "#2D3340" })
+  hl(0, "Visual", { bg = my_theme.selection })
   hl(0, "Search", { fg = my_theme.bg, bg = my_theme.bright_yellow })
   hl(0, "IncSearch", { fg = my_theme.bg, bg = my_theme.bright_cyan })
-  hl(0, "VertSplit", { fg = my_theme.bright_black, bg = my_theme.bg })
+  hl(0, "VertSplit", { fg = my_theme.border, bg = my_theme.bg })
   hl(0, "SignColumn", { bg = my_theme.bg })
-  hl(0, "Pmenu", { fg = my_theme.fg, bg = my_theme.bright_black })
+  hl(0, "Pmenu", { fg = my_theme.fg, bg = my_theme.surface1 })
   hl(0, "PmenuSel", { fg = my_theme.bg, bg = my_theme.cyan })
-  hl(0, "StatusLine", { fg = my_theme.fg, bg = my_theme.bright_black })
+  hl(0, "StatusLine", { fg = my_theme.fg, bg = my_theme.surface1 })
   hl(0, "StatusLineNC", { fg = my_theme.comment, bg = my_theme.bg })
-  hl(0, "TabLine", { fg = my_theme.comment, bg = my_theme.bright_black })
+  hl(0, "TabLine", { fg = my_theme.comment, bg = my_theme.surface1 })
   hl(0, "TabLineSel", { fg = my_theme.cyan, bg = my_theme.bg })
   hl(0, "TabLineFill", { bg = my_theme.bg })
 
-  -- Standard Syntax Highlighting
+  -- Standard Syntax Highlighting (Cool Slate & Sage)
   hl(0, "Comment", { fg = my_theme.comment, italic = true })
-  hl(0, "Constant", { fg = my_theme.cyan })
+  hl(0, "Constant", { fg = my_theme.magenta })
   hl(0, "String", { fg = my_theme.green })
   hl(0, "Character", { fg = my_theme.green })
-  hl(0, "Number", { fg = my_theme.bright_yellow })
-  hl(0, "Boolean", { fg = my_theme.bright_yellow })
-  hl(0, "Float", { fg = my_theme.bright_yellow })
-  hl(0, "Identifier", { fg = my_theme.red })
-  hl(0, "Function", { fg = my_theme.blue })
-  hl(0, "Statement", { fg = my_theme.magenta })
-  hl(0, "Conditional", { fg = my_theme.magenta })
-  hl(0, "Repeat", { fg = my_theme.magenta })
-  hl(0, "Label", { fg = my_theme.magenta })
-  hl(0, "Operator", { fg = my_theme.cyan })
-  hl(0, "Keyword", { fg = my_theme.magenta })
-  hl(0, "Exception", { fg = my_theme.magenta })
-  hl(0, "PreProc", { fg = my_theme.yellow })
+  hl(0, "Number", { fg = my_theme.magenta })
+  hl(0, "Boolean", { fg = my_theme.magenta })
+  hl(0, "Float", { fg = my_theme.magenta })
+  hl(0, "Identifier", { fg = my_theme.fg })
+  hl(0, "Function", { fg = my_theme.cyan })
+  hl(0, "Statement", { fg = my_theme.blue })
+  hl(0, "Conditional", { fg = my_theme.blue })
+  hl(0, "Repeat", { fg = my_theme.blue })
+  hl(0, "Label", { fg = my_theme.blue })
+  hl(0, "Operator", { fg = my_theme.blue })
+  hl(0, "Keyword", { fg = my_theme.blue })
+  hl(0, "Exception", { fg = my_theme.blue })
+  hl(0, "PreProc", { fg = my_theme.peach })
   hl(0, "Type", { fg = my_theme.yellow })
-  hl(0, "Special", { fg = my_theme.blue })
+  hl(0, "Special", { fg = my_theme.bright_cyan })
   hl(0, "Underlined", { underline = true })
   hl(0, "Error", { fg = my_theme.bright_red, bg = my_theme.bg, bold = true })
   hl(0, "Todo", { fg = my_theme.bg, bg = my_theme.yellow, bold = true })
 
   -- Treesitter Syntax Highlighting
   hl(0, "@variable", { fg = my_theme.fg })
-  hl(0, "@variable.builtin", { fg = my_theme.red })
-  hl(0, "@variable.parameter", { fg = my_theme.fg })
+  hl(0, "@variable.builtin", { fg = my_theme.red, italic = true })
+  hl(0, "@variable.parameter", { fg = my_theme.bright_blue, italic = true })
   hl(0, "@variable.member", { fg = my_theme.fg })
-  hl(0, "@constant", { fg = my_theme.cyan })
-  hl(0, "@constant.builtin", { fg = my_theme.cyan })
-  hl(0, "@module", { fg = my_theme.yellow })
+  hl(0, "@constant", { fg = my_theme.magenta })
+  hl(0, "@constant.builtin", { fg = my_theme.red, italic = true })
+  hl(0, "@module", { fg = my_theme.fg })
   hl(0, "@string", { fg = my_theme.green })
-  hl(0, "@string.escape", { fg = my_theme.cyan })
+  hl(0, "@string.escape", { fg = my_theme.bright_cyan })
   hl(0, "@string.regex", { fg = my_theme.bright_cyan })
   hl(0, "@character", { fg = my_theme.green })
-  hl(0, "@number", { fg = my_theme.bright_yellow })
-  hl(0, "@boolean", { fg = my_theme.bright_yellow })
-  hl(0, "@float", { fg = my_theme.bright_yellow })
-  hl(0, "@function", { fg = my_theme.blue })
-  hl(0, "@function.builtin", { fg = my_theme.blue })
-  hl(0, "@function.call", { fg = my_theme.blue })
-  hl(0, "@function.method", { fg = my_theme.blue })
-  hl(0, "@function.method.call", { fg = my_theme.blue })
+  hl(0, "@number", { fg = my_theme.magenta })
+  hl(0, "@boolean", { fg = my_theme.magenta })
+  hl(0, "@float", { fg = my_theme.magenta })
+  hl(0, "@function", { fg = my_theme.cyan })
+  hl(0, "@function.builtin", { fg = my_theme.cyan })
+  hl(0, "@function.call", { fg = my_theme.cyan })
+  hl(0, "@function.method", { fg = my_theme.cyan })
+  hl(0, "@function.method.call", { fg = my_theme.cyan })
   hl(0, "@constructor", { fg = my_theme.yellow })
-  hl(0, "@keyword", { fg = my_theme.magenta })
-  hl(0, "@keyword.function", { fg = my_theme.magenta })
-  hl(0, "@keyword.return", { fg = my_theme.magenta })
-  hl(0, "@keyword.operator", { fg = my_theme.magenta })
-  hl(0, "@keyword.import", { fg = my_theme.magenta })
-  hl(0, "@keyword.conditional", { fg = my_theme.magenta })
-  hl(0, "@keyword.repeat", { fg = my_theme.magenta })
-  hl(0, "@keyword.exception", { fg = my_theme.magenta })
-  hl(0, "@operator", { fg = my_theme.cyan })
-  hl(0, "@punctuation", { fg = my_theme.fg })
-  hl(0, "@punctuation.bracket", { fg = my_theme.fg })
-  hl(0, "@punctuation.delimiter", { fg = my_theme.fg })
+  hl(0, "@keyword", { fg = my_theme.blue })
+  hl(0, "@keyword.function", { fg = my_theme.blue })
+  hl(0, "@keyword.return", { fg = my_theme.blue })
+  hl(0, "@keyword.operator", { fg = my_theme.blue })
+  hl(0, "@keyword.import", { fg = my_theme.blue })
+  hl(0, "@keyword.conditional", { fg = my_theme.blue })
+  hl(0, "@keyword.repeat", { fg = my_theme.blue })
+  hl(0, "@keyword.exception", { fg = my_theme.blue })
+  hl(0, "@operator", { fg = my_theme.blue })
+  hl(0, "@punctuation", { fg = my_theme.overlay1 })
+  hl(0, "@punctuation.bracket", { fg = my_theme.overlay1 })
+  hl(0, "@punctuation.delimiter", { fg = my_theme.overlay1 })
   hl(0, "@punctuation.special", { fg = my_theme.cyan })
   hl(0, "@type", { fg = my_theme.yellow })
   hl(0, "@type.builtin", { fg = my_theme.yellow })
   hl(0, "@type.definition", { fg = my_theme.yellow })
   hl(0, "@property", { fg = my_theme.fg })
-  hl(0, "@attribute", { fg = my_theme.yellow })
-  hl(0, "@tag", { fg = my_theme.red })
-  hl(0, "@tag.attribute", { fg = my_theme.yellow })
-  hl(0, "@tag.delimiter", { fg = my_theme.fg })
+  hl(0, "@attribute", { fg = my_theme.peach })
+  hl(0, "@attribute.builtin", { fg = my_theme.peach })
+  hl(0, "@tag", { fg = my_theme.cyan })
+  hl(0, "@tag.builtin", { fg = my_theme.blue })
+  hl(0, "@tag.attribute", { fg = my_theme.bright_blue, italic = true })
+  hl(0, "@tag.delimiter", { fg = my_theme.overlay1 })
   hl(0, "@comment", { fg = my_theme.comment, italic = true })
+
+  -- LSP Semantic Tokens (keep Python/TS LSP aligned with Treesitter)
+  hl(0, "@lsp.type.parameter", { link = "@variable.parameter" })
+  hl(0, "@lsp.type.property", { link = "@property" })
+  hl(0, "@lsp.type.variable", { link = "@variable" })
+  hl(0, "@lsp.type.decorator", { link = "@attribute" })
 
   -- Diagnostics
   hl(0, "DiagnosticError", { fg = my_theme.bright_red })
@@ -139,9 +153,9 @@ local function apply_my_theme()
   hl(0, "GitSignsDelete", { fg = my_theme.red })
 
   -- Telescope
-  hl(0, "TelescopeNormal", { fg = my_theme.fg, bg = my_theme.bg })
-  hl(0, "TelescopeBorder", { fg = my_theme.bright_black, bg = my_theme.bg })
-  hl(0, "TelescopeSelection", { bg = my_theme.bright_black })
+  hl(0, "TelescopeNormal", { fg = my_theme.fg, bg = my_theme.surface0 })
+  hl(0, "TelescopeBorder", { fg = my_theme.border, bg = my_theme.surface0 })
+  hl(0, "TelescopeSelection", { bg = my_theme.surface1 })
   hl(0, "TelescopeMatching", { fg = my_theme.bright_cyan, bold = true })
 
   -- NvimTree
@@ -215,7 +229,7 @@ require("lazy").setup({
           theme = {
             normal = {
               a = { fg = my_theme.bg, bg = my_theme.cyan, gui = "bold" },
-              b = { fg = my_theme.fg, bg = my_theme.bright_black },
+              b = { fg = my_theme.fg, bg = my_theme.surface1 },
               c = { fg = my_theme.fg, bg = my_theme.bg },
             },
             insert = { a = { fg = my_theme.bg, bg = my_theme.green, gui = "bold" } },

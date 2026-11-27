@@ -16,8 +16,8 @@ cursor-style-blink = true
 background = 232425
 foreground = CCCCC8
 
-palette = 0=#1e2022
-palette = 1=#b07a72
+palette = 0=#3b3e40
+palette = 1=#bc847c
 palette = 2=#7ca090
 palette = 3=#bea86c
 palette = 4=#82a8c4
@@ -25,7 +25,7 @@ palette = 5=#cca0ad
 palette = 6=#88bcb4
 palette = 7=#d8d8d4
 
-palette = 8=#6e7f7c
+palette = 8=#8e8e88
 palette = 9=#cc8f88
 palette = 10=#90c8a4
 palette = 11=#d6c484
@@ -35,7 +35,7 @@ palette = 14=#96d4c8
 palette = 15=#e8eae6
 
 cursor-color = 88bcb4
-selection-background = 2c3032
+selection-background = 3e4247
 selection-foreground = e8eae6
 
 keybind = ctrl+shift+v=paste_from_clipboard
